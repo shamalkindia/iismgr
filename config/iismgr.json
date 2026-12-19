@@ -1,0 +1,29 @@
+{
+  "management": {
+    "listen": "127.0.0.1:8181"
+  },
+  "app_pools": [
+    {
+      "name": "DefaultAppPool",
+      "enabled": true,
+      "max_processes": 1,
+      "auto_start": true
+    }
+  ],
+  "sites": [
+    {
+      "name": "Default Web Site",
+      "enabled": true,
+      "app_pool": "DefaultAppPool",
+      "physical_path": "./wwwroot",
+      "bindings": [
+        {
+          "protocol": "http",
+          "host": "",
+          "port": 8080,
+          "certificate": null
+        }
+      ]
+    }
+  ]
+}
